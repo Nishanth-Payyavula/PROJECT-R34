@@ -1,0 +1,68 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+  color: #f5f2f5;
+  background: #09080e;
+
+  --bg-primary: #09080e;
+  --bg-secondary: #121019;
+  --bg-panel: rgba(25, 19, 32, 0.85);
+
+  --crimson: #dc173b;
+  --crimson-dark: #790b20;
+  --purple: #7027bd;
+  --purple-light: #a56aff;
+
+  --text-primary: #f5f2f5;
+  --text-muted: #9993a5;
+
+  --border: rgba(255, 255, 255, 0.1);
+
+  --font-heading: 'Orbitron', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--purple-light);
+  outline-offset: 4px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+::selection {
+  background: var(--crimson);
+  color: white;
+}
