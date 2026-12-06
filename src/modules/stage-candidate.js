@@ -1160,30 +1160,13 @@ export function createVehicleStage(container) {
       const vehicle = new THREE.Group();
       vehicle.add(car);
       vehicle.scale.setScalar(scale);
-
-     const meshReport = [];
-
+      
 car.traverse((object) => {
   if (object.isMesh) {
     object.castShadow = true;
     object.receiveShadow = true;
-
-    const materials = Array.isArray(object.material)
-      ? object.material
-      : [object.material];
-
-    meshReport.push({
-      meshName: object.name || '(unnamed)',
-      materials: materials.map(
-        (material) => material?.name || '(unnamed)'
-      ).join(', '),
-      geometry: object.geometry?.type || 'Unknown'
-    });
   }
 });
-
-console.log('=== PROJECT R34 MODEL INSPECTION ===');
-console.table(meshReport);
 
       scene.add(vehicle);
       renderer.shadowMap.needsUpdate = true;
