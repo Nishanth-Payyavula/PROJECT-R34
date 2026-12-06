@@ -434,7 +434,7 @@ export function createVehicleStage(container) {
     '/models/r34.glb',
     (gltf) => {
       const car = gltf.scene;
-
+      
       // The stage may have been torn down while the model was loading
       if (disposed) {
         disposeObject(car);

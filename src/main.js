@@ -1,7 +1,7 @@
 
 import './styles/base.css';
 import './styles/landing.css';
-import { createVehicleStage } from './modules/stage.js';
+import { createVehicleStage } from './modules/stage-candidate.js';
 document.querySelector('#app').innerHTML = `
   <main class="site-wrapper">
 
